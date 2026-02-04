@@ -1,0 +1,14 @@
+.claude
+.venv
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Data files (downloaded via scripts/download_data.sh)
+data/
